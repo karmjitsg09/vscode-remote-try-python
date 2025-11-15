@@ -92,6 +92,11 @@ Some things to try:
 
 - [Tweeter App - Python and Django](https://github.com/Microsoft/python-sample-tweeterapp)
 
+## My contribution
+
+Verified docker configuration using devcontainer.json
+Successfully tested the Python environment inside Docker on Ubuntu
+
 ## Contributing
 
 This project welcomes contributions and suggestions.  Most contributions require you to agree to a
